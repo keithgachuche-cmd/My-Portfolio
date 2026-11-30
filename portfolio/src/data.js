@@ -17,8 +17,8 @@ export const profile = {
 
 export const education = {
   school: 'Moringa School',
-  detail: 'Software engineering program covering full stack web development.',
-  when: 'Graduated', // for example: 'Graduated 2025'
+  detail: 'Software Engineering, Full Stack. Front-end and back-end web development.',
+  when: 'May 2026 to December 2026',
 }
 
 export const projects = [
@@ -26,22 +26,22 @@ export const projects = [
     title: 'NADHARI',
     description:
       'An online shop for medical devices, consumables, furniture and lab equipment, built for clinics, labs and homes across Kenya. Browse in KSh, order in a few taps, confirm on WhatsApp.',
-    tags: [], // add the tech you used, for example ['React', 'Tailwind']
-    code: 'https://github.com/TorrezKeith/Nadhari-care-solution', // currently shows 404, check it is public
+    tags: ['React', 'Tailwind CSS', 'Supabase'],
+    code: 'https://github.com/TorrezKeith/Nadhari-care-solution', // showed 404, check it is public
     demo: 'https://nadhari-care-solution.vercel.app/',
   },
   {
     title: 'PCEA Syokimau',
     description:
       'The online home of P.C.E.A Syokimau Church in Kenya. Visitors can find service times and location, explore districts and ministries, give through M-Pesa or bank transfer, follow its social media, and send questions or prayer requests through a contact form.',
-    tags: [], // add the tech you used
+    tags: ['React', 'Tailwind CSS', 'FastAPI', 'SQLite'],
     code: 'https://github.com/TorrezKeith/PCEA-Syokimau',
     demo: 'https://pcea-syokimau.vercel.app/',
   },
 ]
 
 export const skills = [
-  { title: 'Front end', items: ['React', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS'] },
-  { title: 'Back end', items: ['Python'] },
-  { title: 'Tools', items: ['Git', 'GitHub', 'VS Code'] },
+  { title: 'Front end', items: ['React', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS', 'React Router', 'Vite'] },
+  { title: 'Back end', items: ['Python', 'FastAPI', 'REST APIs', 'Supabase', 'SQLite'] },
+  { title: 'Tools', items: ['Git', 'GitHub'] },
 ]
